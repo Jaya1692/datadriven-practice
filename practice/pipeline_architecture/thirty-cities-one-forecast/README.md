@@ -2,7 +2,7 @@
 
 *5 cities. 5 data formats. One prediction.*
 
-[Pipeline Architecture · Hard · on DataDriven](https://datadriven.io/problems/thirty_cities_one_forecast)
+[Pipeline Architecture · Medium · on DataDriven](https://datadriven.io/problems/thirty_cities_one_forecast)
 
 ## How it went
 
