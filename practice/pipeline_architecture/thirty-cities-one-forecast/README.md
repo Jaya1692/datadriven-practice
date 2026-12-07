@@ -1,6 +1,6 @@
 # Thirty Cities, One Forecast
 
-*5 cities. 5 data formats. One prediction.*
+*Every city speaks its own format. One forecast has to hear them all.*
 
 [Pipeline Architecture · Medium · on DataDriven](https://datadriven.io/problems/thirty_cities_one_forecast)
 
