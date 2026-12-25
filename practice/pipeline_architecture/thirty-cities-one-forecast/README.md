@@ -1,6 +1,6 @@
 # Thirty Cities, One Forecast
 
-*Every city speaks its own format. One forecast has to hear them all.*
+*No 2 cities count bikes alike*
 
 [Pipeline Architecture · Medium · on DataDriven](https://datadriven.io/problems/thirty_cities_one_forecast)
 
